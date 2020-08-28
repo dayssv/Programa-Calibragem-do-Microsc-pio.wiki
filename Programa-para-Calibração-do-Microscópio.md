@@ -1,0 +1,5 @@
+Bem vindo ao programa para Calibração do Microscópio.
+
+Este programa busca apresentar uma forma automatizada de calibrar o microscópio confocal de varredura.
+
+A técnica de microscopia confocal de varredura à laser se tornou uma ferramenta devido a atributos não disponíveis em microscopia óptica tradicional, em particular, o modo de contraste. A microscopia confocal oferece várias vantagens com relação aos microscópios de campo amplo convencionais. Ela possui a capacidade de controlar profundidade de campo, reduzindo a informação periférica ao plano focal, aumentando o contraste e, consequentemente, a qualidade da imagem. O microscópio confocal possibilita uma maior resolução em ambos os componentes axiais (lateral e vertical), desta forma, a tecnologia confocal prova ser um dos avanços mais importantes alcançados em microscopia óptica nos últimos anos.
